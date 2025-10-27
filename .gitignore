@@ -1,0 +1,25 @@
+# Build artifacts
+/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.sln
+*.vcxproj*
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node/Next.js
+web/.next/
+web/node_modules/
+web/.env*
+web/.vercel
