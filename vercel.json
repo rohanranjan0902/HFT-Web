@@ -3,9 +3,6 @@
   "builds": [
     { "src": "web/next.config.mjs", "use": "@vercel/next" }
   ],
-  "routes": [
-    { "src": "/(.*)", "dest": "web/$1" }
-  ],
   "headers": [
     {
       "source": "/(.*)",
