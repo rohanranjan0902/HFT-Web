@@ -23,3 +23,8 @@ web/.next/
 web/node_modules/
 web/.env*
 web/.vercel
+
+# Local executables and outputs
+benchmark
+simple_engine
+benchmark_output*.txt
