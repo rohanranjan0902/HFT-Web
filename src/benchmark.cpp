@@ -6,6 +6,8 @@
 #include <random>
 #include <thread>
 #include <vector>
+#include <numeric>
+#include <algorithm>
 
 using namespace HFT;
 
